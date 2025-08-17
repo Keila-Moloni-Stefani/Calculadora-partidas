@@ -36,7 +36,8 @@ cd Calculadora-partidas
 
 ```bash
 Como testar a funcionalidade
-- Acrescente o resultado desejado para teste, salva os adicionais
+- Acrescente o resultado desejado para teste na let resultado_jogo = resultado(100, 25);
+por exemplo. Salva os adicionais
 - No terminal no JavaScript, adicionar o comando Node index.js
 ```
 
